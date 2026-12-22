@@ -14,6 +14,7 @@
 
 | Project | What it is |
 |---|---|
+| [blah-blah-bot](https://github.com/Radek-Wojcik/blah-blah-bot) | Local meeting recorder for Windows that turns calls into GitHub issues and Discord summaries (Rust, Tauri, React, Python) |
 | [RGBcontroller](https://github.com/Radek-Wojcik/RGBcontroller) | Windows RGB and ambilight controller (C# .NET, React UI) |
 | [smart-irrigation](https://github.com/Radek-Wojcik/smart-irrigation) | Three-zone irrigation controller on ESP32 with a TFT panel and a web UI |
 | [chwytatron](https://github.com/Radek-Wojcik/chwytatron) | 6-DOF arm with 100:1 cycloidal gearboxes and a tool changer (work in progress) |
